@@ -4,10 +4,10 @@
 Sigue estos pasos **en orden** antes de abrir los cuadernos:
 
 ### 1. Descargar el repositorio
-Clona este repositorio o descárgalo como `.zip` desde GitHub (`Code` → `Download ZIP`) y descomprímelo en una carpeta de trabajo en tu equipo.
+Descárga este repositorio como `.zip` desde GitHub (`Code` → `Download ZIP`) y descomprímelo en una carpeta de trabajo en tu equipo.
 
 ### 2. Descargar y ejecutar el instalador del entorno (Anexo 9.1)
-1. Descarga el archivo `.zip` del **instalador del entorno** incluido en el repositorio.
+1. Descarga el archivo `.zip` del **Entorno_ConvLSTM** incluido en el repositorio.
 2. Descomprime el archivo en tu carpeta local.
 3. Ejecuta el instalador siguiendo las instrucciones incluidas en su interior para crear el entorno de Python con TensorFlow, Keras, NumPy, Pandas, Matplotlib, Scikit-Learn y demás dependencias necesarias.
 
